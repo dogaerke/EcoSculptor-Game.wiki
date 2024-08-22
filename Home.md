@@ -38,10 +38,10 @@ The game will end if one or more species disappear.
 
 - ## [Test Results](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/wiki/Test-Results)
 
-- ## [CENG 408 Project Report PDF](https://drive.google.com/file/d/1vmhWE1PIKqkHUMbkLg2V3F2hV7wpgzvG/view?usp=sharing)
+- ## [EcoSculptor Project Report PDF](https://drive.google.com/file/d/1vmhWE1PIKqkHUMbkLg2V3F2hV7wpgzvG/view?usp=sharing)
 
-- ## [CENG 408 Poster PDF](https://drive.google.com/file/d/1-tJoPu29nWvhPoFJrHw3R0iqjtTinQ8T/view?usp=sharing)
+- ## [EcoSculptor Poster PDF](https://drive.google.com/file/d/1-tJoPu29nWvhPoFJrHw3R0iqjtTinQ8T/view?usp=sharing)
 
-- ## [CENG 408 Demo Video Link](https://www.youtube.com/watch?v=ViMa-MOm5ZM&ab_channel=%C3%96zg%C3%BCnDo%C4%9Fan)
+- ## [EcoSculptor Demo Video Link](https://www.youtube.com/watch?v=ViMa-MOm5ZM&ab_channel=%C3%96zg%C3%BCnDo%C4%9Fan)
 
-- ## [CEN 408 Presentation](https://docs.google.com/presentation/d/1gJ3fMlA9JIT7qWWbYphauD8j1ELKCKWg0Xly5eu7_Oo/edit?usp=sharing)
+- ## [EcoSculptor Presentation](https://docs.google.com/presentation/d/1gJ3fMlA9JIT7qWWbYphauD8j1ELKCKWg0Xly5eu7_Oo/edit?usp=sharing)
