@@ -21,9 +21,6 @@ For instance,
 The game will end if one or more species disappear.
 
 # Project Documents
-- ## Project Workplan
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/aa615f28-e985-43ec-93ac-455f5bfcd34d)
-
 
 - ## [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/wiki/Literature-Review)
 
