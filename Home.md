@@ -22,21 +22,21 @@ The game will end if one or more species disappear.
 
 # Project Documents
 
-- ## [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/wiki/Literature-Review)
+- ## [Literature Review](https://github.com/dogaerke/EcoSculptor-Game/wiki/Literature-Review)
 
-- ## [Software Requirements Specification (SRS) Document](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/wiki/Software-Requirements-Specification-Document)
+- ## [Software Requirements Specification (SRS) Document](https://github.com/dogaerke/EcoSculptor-Game/wiki/Software-Requirements-Specification-Document)
 
-- ## [Game Design Document (GDD)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/wiki/Game-Design-Document)
+- ## [Game Design Document (GDD)](https://github.com/dogaerke/EcoSculptor-Game/wiki/Game-Design-Document)
 
 - ## [Project Web Page](https://ozgundogan2000.wixsite.com/ecosculptor)
 
 - ## [Project Report PDF](https://drive.google.com/file/d/14kLW3BM6FG9R_-VtGyh9rs8_p7TAa7U0/view?usp=sharing)
 
-- ## [Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/wiki/Test-Plan-Document)
+- ## [Test Plan Document](https://github.com/dogaerke/EcoSculptor-Game/wiki/Test-Plan-Document)
 
-- ## [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/wiki/User-Manual)
+- ## [User Manual](https://github.com/dogaerke/EcoSculptor-Game/wiki/User-Manual)
 
-- ## [Test Results](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/wiki/Test-Results)
+- ## [Test Results](https://github.com/dogaerke/EcoSculptor-Game/wiki/Test-Results)
 
 - ## [EcoSculptor Project Report PDF](https://drive.google.com/file/d/1vmhWE1PIKqkHUMbkLg2V3F2hV7wpgzvG/view?usp=sharing)
 
