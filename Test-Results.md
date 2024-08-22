@@ -12,14 +12,14 @@
 | TC ID         | Date Run   | Priority | Run By            | Results | Explanation                                                   |
 |---------------|------------|----------|-------------------|---------|---------------------------------------------------------------|
 | GPM.NG_BTN    | 23.05.2024 | H        | Doğa Melis ERKE   | Pass    | New game has been loaded.                                     |
-| GPM.LG_BTN    | 23.05.2024 | H        | Doğa Melis ERKE   | Pass    | The saved game has been loaded.                               |
+| GPM.LG_BTN    | 23.05.2024 | H        | Doğa Melis ERKE   | Fail    | The saved game has been loaded.                               |
 | GPM.EG_BTN    | 23.05.2024 | M        | Doğa Melis ERKE   | Pass    | The game has been closed and returned to the desktop.         |
 | GPM.STNGS_BTN | 23.05.2024 | M        | Doğa Melis ERKE   | Pass    | The settings window has been opened.                          |
-| GPM.MV_SLDR   | 23.05.2024 | L        | Doğa Melis ERKE   | Fail    | Could not adjust the music volume via the slider.             |
+| GPM.MV_SLDR   | 23.05.2024 | L        | Doğa Melis ERKE   | Pass    | Could not adjust the music volume via the slider.             |
 | GPM.Windowed_CB| 23.05.2024 | L        | Ege ÖZÇELİK       | Pass    | The “Window” button was selected by checking the windowed checkbox. |
 | GPM.CT_BTN    | 23.05.2024 | L        | Ege ÖZÇELİK       | Pass    | Provides tile catalog on click.                               |
 | GPM.A_SPW     | 23.05.2024 | L        | Ege ÖZÇELİK       | Pass    | Animals spawn when specific conditions are met.               |
-| GPM.Save_BTN  | 23.05.2024 | L        | Ege ÖZÇELİK       | Pass    | Pressing the save button saves the current game to be loaded later. |
+| GPM.Save_BTN  | 23.05.2024 | L        | Ege ÖZÇELİK       | Fail    | Pressing the save button saves the current game to be loaded later. |
 | GPM.Cancel_BTN| 23.05.2024 | L        | Özgün DOĞAN       | Pass    | Pressing the cancel button closes settings                    |
 | GPM.QG_BTN    | 23.05.2024 | M        | Özgün DOĞAN       | Pass    | When pressing quit game button the player is directed to main menu |
 | GPM.PAB_BTN   | 23.05.2024 | H        | Özgün DOĞAN       | Fail    | This button will not be present in the last release           |
