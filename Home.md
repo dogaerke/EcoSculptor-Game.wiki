@@ -1,4 +1,4 @@
-# ceng-407-408-2023-2024-EcoSculptor
+# 2023-2024-EcoSculptor-Graduation Project
 # EcoSculptor
 # Advisor
 [Dr. Abdül Kadir GÖRÜR](https://github.com/abdulkadirgorur)
